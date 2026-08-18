@@ -299,6 +299,9 @@ body {
   width: 100%;
   height: 456px;
 }
+.material-value-tip {
+  color: #EE7600;
+}
 .icon-not-allowed {
   opacity: 0.4;
   cursor: not-allowed;
